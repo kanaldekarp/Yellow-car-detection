@@ -7,3 +7,7 @@ env/
 venv/
 .env
 .ipynb_checkpoints/
+
+# Sample videos (too large for git; use your own)
+Videos/
+*.mp4

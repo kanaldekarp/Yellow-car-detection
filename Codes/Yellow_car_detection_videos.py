@@ -358,11 +358,8 @@ def yellow_car(videoPath):
 
 
 
-video_path = os.path.join(
-    BASE_DIR,
-    "..",
-    "Videos",
-    "Yellow cars descend on Cotswold village in support of local [LPxc8KYO3Jk].mp4"
-)
-
-yellow_car(video_path)
+if __name__ == "__main__":
+    if len(sys.argv) < 2:
+        print("Usage: python Codes/Yellow_car_detection_videos.py <path-to-video>")
+        sys.exit(1)
+    yellow_car(sys.argv[1])

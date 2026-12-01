@@ -1,0 +1,2 @@
+opencv-contrib-python>=4.8,<5  # OpenCV 5 removed cv.dnn.readNetFromCaffe
+numpy>=1.24

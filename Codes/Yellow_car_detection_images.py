@@ -108,7 +108,7 @@ def yellow_car(imgPath):
         print("No yellow car found")
 
 
-#image path
-img_path = os.path.join(BASE_DIR, "..", "images", "yellow-beetle.jpg")
-
-yellow_car(img_path)
+if __name__ == "__main__":
+    # Use the image given on the command line, or a bundled sample
+    img_path = sys.argv[1] if len(sys.argv) > 1 else os.path.join(BASE_DIR, "..", "images", "yellow-beetle.jpg")
+    yellow_car(img_path)
